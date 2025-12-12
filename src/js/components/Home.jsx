@@ -12,38 +12,30 @@ export default function Home() {
       <div className="container mt-4">
         <Jumbotron />
 
-        <div className="row mt-4">
-          <div className="col-md-3 mb-3">
-            <Card 
-              title="Card title"
-              text="Lorem ipsum dolor sit amet."
-              img="https://via.placeholder.com/500x325"
-            />
-          </div>
+        <div className="cards-container">
+          <Card 
+            title="Card title"
+            text="Lorem ipsum dolor sit amet."
+            img="https://placehold.co/600x400"
+          />
 
-          <div className="col-md-3 mb-3">
-            <Card 
-              title="Card title"
-              text="Lorem ipsum dolor sit amet."
-              img="https://via.placeholder.com/500x325"
-            />
-          </div>
+          <Card 
+            title="Card title"
+            text="Lorem ipsum dolor sit amet."
+            img="https://placehold.co/600x400"
+          />
 
-          <div className="col-md-3 mb-3">
-            <Card 
-              title="Card title"
-              text="Lorem ipsum dolor sit amet."
-              img="https://via.placeholder.com/500x325"
-            />
-          </div>
+          <Card 
+            title="Card title"
+            text="Lorem ipsum dolor sit amet."
+            img="https://placehold.co/600x400"
+          />
 
-          <div className="col-md-3 mb-3">
-            <Card 
-              title="Card title"
-              text="Lorem ipsum dolor sit amet."
-              img="https://via.placeholder.com/500x325"
-            />
-          </div>
+          <Card 
+            title="Card title"
+            text="Lorem ipsum dolor sit amet."
+            img="https://placehold.co/600x400"
+          />
         </div>
       </div>
 

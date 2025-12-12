@@ -13,7 +13,7 @@ export default function Navbar() {
           data-bs-target="#navbarNav"
         >
           <span className="navbar-toggler-icon"></span>
-        </button>
+        </button> 
 
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
